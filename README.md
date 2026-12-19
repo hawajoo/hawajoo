@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Hasan! 👋
 
-<!--
-**hawajoo/hawajoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an ICT student at Bahrain Polytechnic with an interest in technology and software development.
 
-Here are some ideas to get you started:
+### About Me
+- 🎓 ICT Student at Bahrain Polytechnic
+- 🔐 Interested in Cybersecurity
+- 🌐 Interested in Networking and Network Security
+- 💻 Learning Full-Stack Development
+- 🚀 Always learning and improving my technical skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+
+- **Programming:** Go, Java, JavaScript
+- **Web Development:** HTML, CSS
+- **Database:** SQLite
+- **Cybersecurity:** Kali Linux, Nmap, Wireshark
+- **Networking:** TCP/IP, Routing & Switching
+- **Tools:** Git, GitHub, VMware, Linux
+
+### Currently Learning
+- Full-Stack Development
+- Cybersecurity and Ethical Hacking
+- Network Security
+
+### Connect with Me
+- GitHub: [@hawajoo](https://github.com/hawajoo)
+
+---
+
+⭐ Thanks for visiting my profile!
